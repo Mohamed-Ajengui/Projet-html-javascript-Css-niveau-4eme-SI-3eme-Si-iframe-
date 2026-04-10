@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title></title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='messtyles.css'>
+    <script src='mescontroles.js'></script>
+</head>
+<body class="haymana">
+    <form action="validation.php" method="get" onsubmit="return calculer1()">
+        <div>
+            <label for="pre">Prenom</label>
+            <input type="text" id="pre">
+            <span id="prer"></span>
+        </div>
+        <span><p id="erreur1"></p></span>
+        <div><label for="kg">Poids (en Kilogramme)</label>
+            <input type="text" id="kg" placeholder="En Kilogramme"></div>
+            <span id="erreurkg"></span>
+        <div>
+            <label for="cm">Taille (en Centimetre)</label>
+            <input type="text" id="cm" placeholder="En Centimetre"></div>
+        </div>
+        <span><p id="erreurcm"></p></span>
+        <div >
+            <input type="reset" class="gondy" value="Vider les champs">
+            <input type="submit" class="gondy" value="Calculer (SI)">
+        </div>
+        <span><p id="res"></p></span>
+    </form>
+</body>
+</html>

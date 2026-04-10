@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title></title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='messtyles.css'>
+    <script src='mescontroles.js'></script>
+</head>
+<body class="haymana">
+    <form action="" onsubmit="return calculer2()">
+        <div>
+            <label for="pre">Prenom</label>
+            <input type="text" id="pre">
+        </div>
+        <span id="prer"></span>
+        <div><label for="pound">Poids (en Livres)</label>
+            <input type="text" id="pound" placeholder="En Livres"></div>
+            <span><p id="erreurpd"></p></span>
+        <div>
+            <label for="ft">Taille En (Pieds)</label>
+            <input type="text" id="ft" placeholder="En (Pieds)"></div>
+            <span><p id="erreurft"></p></span>
+        </div>
+        <div>
+            <label for="pp">Taille En (Pouces)</label>
+            <input type="text" id="pp" placeholder="En (Pouces)"></div>
+            <span id="erreurpp"></span>
+        </div>
+        <div >
+            <input type="reset" class="gondy" value="Vider les champs">
+            <input type="submit" class="gondy" value="Calculer (USA)">
+        </div>
+        <span><p id="res"></p></span>
+    </form>
+</body>
+</html>

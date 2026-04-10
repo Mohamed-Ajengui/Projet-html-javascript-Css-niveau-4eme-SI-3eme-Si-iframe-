@@ -1,0 +1,70 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+label{
+    display: block;
+}
+input{
+    width: 200px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+.gondy{
+    width: 130px;
+    padding: 9px;
+    border-radius: 15%;
+    display: inline-block;
+    background: #1f6140;
+    color: white;
+}
+h1{
+    font-size: 15px;
+    color: #0c723f;
+
+}
+body{
+    background: #009148;
+}
+header{
+    background: #fff;
+    height: 40px;
+    margin-bottom: 20px;
+    padding: 5px;
+}
+nav{
+    background:#fff;
+    margin-bottom: 20px;
+    height: fit-content;
+
+
+}
+section{
+    background-color: #fff;
+
+}
+#b{
+    background-color: #fff;
+    display: inline-block;
+
+}
+#c{
+    background-color:#fff;
+    display: inline-block;
+
+}
+.haymana{
+    background:#fff;
+
+}
+iframe{
+    width: fit-content;
+    height: 350px;
+}
+#a1 {
+    color: rgb(255, 255, 255);
+    background: #11a059;
+
+}
+#a2{
+    color:#004723;
+}
